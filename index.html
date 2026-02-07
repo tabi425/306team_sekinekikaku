@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- css読み込み -->
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/splide.min.css">
+    <script src="./js/splide.min.js"></script>
+    <link rel="stylesheet" href="./css/slider.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+    <!-- フォント読み込み -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&family=Fugaz+One&family=Kaisei+Decol&display=swap"
+        rel="stylesheet">
+
+    <title>エソラ堂</title>
+    <link rel="stylesheet" href="./img/esoradonTop.ico" type=“image/x-icon”>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div class="logoArea">
+                    <a href="#index.html">
+                        <h1><img src="./img/esorado.png" alt="エソラ堂"></h1>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-wrapper" id="hamburger">
+                <div class="menu">
+                    <nav>
+                        <div class="inner">
+                            <ul>
+                                <li>
+                                    <a href="#plofile" class="nikukyu"><img src="./img/nikukyu.png"
+                                            alt="エソラ堂とは">エソラ堂とは</a>
+                                </li>
+                                <li>
+                                    <a href="#portforio" class="nikukyu"><img src="./img/nikukyu.png"
+                                            alt="名刺サンプル">名刺サンプル</a>
+                                </li>
+                                <li>
+                                    <a href="#price" class="nikukyu"><img src="./img/nikukyu.png" alt="料金表">料金表</a>
+                                </li>
+                                <li>
+                                    <a href="#orderFlow" class="nikukyu"><img src="./img/nikukyu.png"
+                                            alt="ご注文の流れ">ご注文の流れ</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+
+                    <div class="toggleBtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div id="mask"></div>
+                </div>
+
+    </header>
+
+    <section class="mvSec" id="mv">
+        <div class="container">
+            <!-- splideを動かすためのHTML -->
+            <div class="splide" role="group" aria-label="Splideの基本的なHTML">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide">
+                            <picture>
+                                <source srcset="./img/fvres1.jpg" media="(max-width: 639px)">
+                                <source srcset="./img/mv1.png" media="(min-width: 640px)">
+                                <img src="./img/mv1.png" alt=“esora1”>
+                            </picture>
+                        </li>
+                        <li class="splide__slide">
+                            <picture>
+                                <source srcset="./img/fvres2.jpg" media="(max-width: 639px)">
+                                <source srcset="./img/mv2.png" media="(min-width: 640px)">
+                                <img src="./img/mv2.png" alt=“esora2”>
+                            </picture>
+                        </li>
+                        <li class="splide__slide">
+                            <picture>
+                                <source srcset="./img/fvres3.jpg" media="(max-width: 639px)">
+                                <source srcset="./img/mv3.png" media="(min-width: 640px)">
+                                <img src="./img/mv3.png" alt=“esora3”>
+                            </picture>
+                        </li>
+                        <li class="splide__slide">
+                            <picture>
+                                <source srcset="./img/fvres4.jpg" media="(max-width: 639px)">
+                                <source srcset="./img/fv4.jpg" media="(min-width: 640px)">
+                                <img src="./img/fv4.jpg" alt=“esora4”>
+                            </picture>
+                        </li>
+                        <li class="splide__slide">
+                            <picture>
+                                <source srcset="./img/fvres5.jpg" media="(max-width: 639px)">
+                                <source srcset="./img/fv6.jpg" media="(min-width: 640px)">
+                                <img src="./img/fvres5.jpg" alt=“esora5”>
+                            </picture>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p><span id="top">オンリーWanの</span></p>
+            <p><span id="bottom">うちのこ名刺</span></p>
+        </div>
+
+        <!-- スクロールガイド -->
+        <div class="container_01">
+            <a href="#" class="scroll-down_01">
+                <div class="circle-text_01"></div>
+                <div class="arrow_01"></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- エソラ堂とは -->
+    <section id="plofile">
+        <div class="container">
+            <div class="consept">
+                <h2 class="ribbon"><span>エソラ堂とは</span></h2>
+            </div>
+            <div class="question">
+                <h3>その「はじめまして」<br>
+                    本当に覚えてもらえていますか？</h3>
+                <p id="phrase">そのご縁、大切に残せていますか？<br>
+                    素敵な出会い、きちんとつながっていますか？</p>
+                <p class="text">エソラ堂はオンリーワンのうちのこ名刺とミニノボリを制作しお届けしております。<br>
+                    <br>
+                    お写真とイメージをお伝え頂くことでイベントやオフ会の名刺交換で「わっ、かわいい！」とお相手の方に言ってもらえるような、インパクトのある名刺を作ってみませんか？
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- サンプル -->
+    <section id="portforio">
+        <div class="galleryWrap">
+            <h2 class="ribbon"><span>名刺サンプル</span></h2>
+            <div class="galleryInner">
+                <!-- 1つめのスライド -->
+                <div class="photoGallery">
+                    <ul class="photoContents1">
+                        <li><img src="img/hana.jpg" alt=""><br>
+                        </li>
+                        <li><img src="img/kaisora.jpg" alt=""><br>
+                        </li>
+                        <li><img src="img/nobutan.jpg" alt=""><br>
+                        </li>
+                        <li><img src="img/orian.jpg" alt=""><br>
+                        </li>
+                    </ul>
+                    <ul class="photoContents1">
+                        <li><img src="img/hana.jpg" alt=""><br>
+                        </li>
+                        <li><img src="img/kaisora.jpg" alt=""><br>
+                        </li>
+                        <li><img src="img/nobutan.jpg" alt=""><br>
+                        </li>
+                        <li><img src="img/orian.jpg" alt=""><br>
+                        </li>
+                    </ul>
+                </div>
+                <!-- 2つめのスライド -->
+                <div class="photoGallery">
+                    <ul class="photoContents2">
+                        <li><img src="img/asuna.jpg" alt="">
+                        </li>
+                        <li><img src="img/cocosora.jpg" alt="">
+                        </li>
+                        <li><img src="img/esorado.jpg" alt="">
+                        </li>
+                        <li><img src="img/kyaran.jpg" alt="">
+                        </li>
+                        <li><img src="img/leon.png" alt="">
+                        </li>
+                        <li><img src="img/mint.png" alt="">
+                        </li>
+                        <li><img src="img/pecomil.jpg" alt="">
+                        </li>
+                    </ul>
+                    <ul class="photoContents2">
+                        <li><img src="img/asuna.jpg" alt="">
+                        </li>
+                        <li><img src="img/cocosora.jpg" alt="">
+                        </li>
+                        <li><img src="img/esorado.jpg" alt="">
+                        </li>
+                        <li><img src="img/kyaran.jpg" alt="">
+                        </li>
+                        <li><img src="img/leon.png" alt="">
+                        </li>
+                        <li><img src="img/mint.png" alt="">
+                        </li>
+                        <li><img src="img/pecomil.jpg" alt="">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- みなさんのオーダー例 -->
+        <div class="container">
+            <div class="gallery">
+                <h2 id="orderExample" class="ribbon"><span>みなさんのオーダー例</span></h2>
+            </div>
+            <div class="sampleBox">
+                <div class="imgBox pos1">
+                    <img src="./img/momo1.png" alt="モモちゃん（表）">
+                    <img src="./img/momo2.png" alt="モモちゃん（裏）">
+                    <p class="cardDescription">
+                        パピーらしく爽やかなイエロー背景に、<br>
+                        ももちゃんのお名前にちなんで<br>
+                        ももに乗ってみました</p>
+                </div>
+                <div class="imgBox pos2">
+                    <img src="./img/mi-na.png" alt="ミーナちゃん（表）">
+                    <img src="./img/marin.png" alt="マリンちゃん（裏）">
+                    <p class="cardDescription">
+                        美味しいお出汁につかったミーナちゃんと<br>
+                        パエリアに乗ったマリンちゃんを<br>
+                        再現してみました※同じオーナーさんです</p>
+                </div>
+                <div class="imgBox pos3">
+                    <img src="./img/charlotte1.png" alt="シャーちゃん（表）">
+                    <img src="./img/charlotte2.png" alt="シャーちゃん（裏）">
+                    <p class="cardDescription">
+                        チャーミングなシャーロットちゃんの<br>
+                        イメージに合わせて、ピンクの背景に<br>
+                        レッドのアクセントカラーで締めました</p>
+                </div>
+                <div class="imgBox pos4">
+                    <img src="./img/leo1.png" alt="令王君（表）">
+                    <img src="./img/leo2.png" alt="令王君（裏）">
+                    <p class="cardDescription">
+                        神戸イメージのご依頼でしたので、青い海、<br>
+                        青い空のハーバーランドと、豚まんに乗った<br>
+                        令王君。裏は大好きなイチゴをあしらいました</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- サイズ見本 -->
+    <section id="sample">
+        <div class="container">
+            <h2 class="ribbon"><span>サイズ見本</span></h2>
+            <div class="inner">
+                <div class="container">
+                    <div class="size">
+                        <picture>
+                            <source srcset="./img/sizeMobile.png" media="(max-width: 639px)">
+                            <source srcset="./img/size.png" media="(min-width: 640px)">
+                            <img src="./img/size.png" alt="サイズ見本">
+                        </picture>
+                        <p>※名刺は100枚単位での受付となります。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 料金表 -->
+    <section id="price">
+        <div class="priceWrap">
+            <h2 class="ribbon"><span>料金表</span></h2>
+            <div class="priceInner">
+                <div class="size">
+                    <picture>
+                        <source srcset="./img/priceMobile.webp" media="(max-width: 639px)">
+                        <source srcset="./img/price.webp" media="(min-width: 640px)">
+                        <img src="./img/price.webp" alt="料金表">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ご注文の流れ -->
+    <section id="orderFlow">
+        <div class="container">
+            <h2 class="ribbon"><span>ご注文の流れ</span></h2>
+            <div class="guidelines">
+                <img src="./img/order1.webp" alt="説明1">
+                <ul>
+                    <li>エソラ堂公式アカウントをフォロー</li>
+                    <li class="supplement">※<span class="capitalize">instagram</span>または<span
+                            class="uppercase">line</span>
+                </ul>
+            </div>
+            <div class="poly">
+                <img src="./img/Polygon2.png" alt="arrow">
+            </div>
+            <div class="guidelines">
+                <img src="./img/order2.webp" alt="説明2">
+                <ul>
+                    <li>メッセージ機能を使用して制作を依頼</li>
+                    <li class="supplement">※<span class="capitalize">instagram</span>または<span
+                            class="uppercase">line</span>
+                </ul>
+            </div>
+            <div class="poly">
+                <img src="./img/Polygon2.png" alt="arrow">
+            </div>
+            <div class="guidelines">
+                <img src="./img/order3.webp" alt="説明3">
+                <ul>
+                    <li>オーダーフォームが届く</li>
+                    <li class="supplement">※<span class="capitalize">instagram</span>または<span
+                            class="uppercase">line</span>
+                    </li>
+                    <li class="supplement">※使用したいお写真はインスタグラム内の名刺オーダー方法を参照し<br>あらかじめご選定ください</li>
+                </ul>
+            </div>
+            <div class="poly">
+                <img src="./img/Polygon2.png" alt="arrow">
+            </div>
+            <div class="guidelines">
+                <img src="./img/order4.webp" alt="説明4">
+                <ul>
+                    <li>フォームから要望を伝える</li>
+                    <li>オーダータイプ（プランA/プランB)</li>
+                    <li>色合いやイメージ、希望のモチーフ</li>
+                    <li>メッセージの扱いなどの<br>リクエストを記入し送信</li>
+                    <li>フォーム受取り連絡をしますので、<br>その後お写真候補を２−３枚チャットに送信</li>
+                </ul>
+            </div>
+            <div class="poly">
+                <img src="./img/Polygon2.png" alt="arrow">
+            </div>
+            <div class="guidelines">
+                <img src="./img/order5.webp" alt="説明5">
+                <ul>
+                    <li>表と裏のサンプルイメージがDMに届く</li>
+                    <li class="supplement">※２ヶ所まで無料で修正が可能です</li>
+                </ul>
+            </div>
+            <div class="poly">
+                <img src="./img/Polygon2.png" alt="arrow">
+            </div>
+            <div class="guidelines">
+                <img src="./img/order6.webp" alt="説明6">
+                <ul>
+                    <li>確定したデザインで名刺が届く</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="qa">
+        <div class="container">
+            <h2 class="ribbon uppercase"><span>ｑ＆ａ</h2>
+            <dl class="qa uppercase">
+                <dt>q1. プランaとbの違いはなんですか？</dt>
+                <dd>
+                    a.プランaは表は写真一枚、裏はQRコードのシンプルな内容です。<br>
+                    プランbは表と裏にそれぞれ1枚わんちゃんのお写真が入ります。リクエスト内容や頂い<br>
+                    たわんちゃんのお写真のインスピレーションからカスタマイズした名刺を作成します。
+                </dd>
+                <dt>q2. 多頭飼いの場合の料金はどうなりますか？</dt>
+                <dd>
+                    a. 2頭まではプラン料金で対応します。表に2頭もしくは表裏にそれぞれの<br>
+                    ご紹介のパターンも可能です。
+                </dd>
+
+                <dt>q3. 納期と支払い方法を教えてください。</dt>
+                <dd>
+                    a.ご依頼は順番に対応いたします。デザイン開始時にご連絡し、約2週間でお手元に届き<br>
+                    ます。お支払い方法は<span class="capitalize">paypay</span>か銀行振込です（手数料はご負担お願いいたします）
+                </dd>
+                <dt>q4. 他のペットは可能ですか？</dt>
+                <dd>a. わんちゃん猫ちゃんを対応しております。</dd>
+                <dt>q5. ミニのぼりの料金や納期はどうなりますか？</dt>
+                <dd>
+                    a.個別のタイプと団体名のタイプ（例：広島キャバリア会・関東キャバズなど）が<br>
+                    あります。本数とデザインによって料金が変わりますのでお問い合わせください。
+                </dd>
+            </dl>
+        </div>
+    </section>
+    <section id="closing">
+        <div class="container">
+            <div class="message">
+                <p>
+                    看板犬のエソラです。みなさんの名刺のオーダーをお待ちしております！<br>
+                    まずはエソラ堂のインスタグラムのフォローもしくはラインのお友達追加をお願いします。
+                </p>
+            </div>
+            <div class="qrcode">
+                <div class="account insta">
+                    <img src="./img/instagram_qr .png" alt="InstagramQRcode">
+                    <p class="capitalize">instagram</p>
+                </div>
+                <div class="account line">
+                    <img src="./img/LINE.webp" alt="LINEQRcode">
+                    <p class="uppercase">LINE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="topContainer">
+        <button class="topButton">
+            <img src="./img/esoradonTop.png" alt="TOPへ戻る" width="96px">
+            <p class="topText">TOPへ戻る</p>
+        </button>
+    </div>
+
+    <!-- フッター -->
+    <footer>
+        <div class="menu">
+            <nav>
+                <div class="inner">
+                    <ul>
+                        <li>
+                            <a href="#plofile" class="nikukyu"><img src="./img/nikukyu.png" alt="エソラ堂とは">エソラ堂とは</a>
+                        </li>
+                        <li>
+                            <a href="#portforio" class="nikukyu"><img src="./img/nikukyu.png" alt="名刺サンプル">名刺サンプル</a>
+                        </li>
+                        <li>
+                            <a href="#price" class="nikukyu"><img src="./img/nikukyu.png" alt="料金表">料金表</a>
+                        </li>
+                        <li>
+                            <a href="#orderFlow" class="nikukyu"><img src="./img/nikukyu.png" alt="ご注文の流れ">ご注文の流れ</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <p class="capitalize">&copy; 2026 esorado all rights reserved</p>
+    </footer>
+    <script type="text/javascript" src="./js/pagectrl.js"></script>
+    <!-- splideを起動するためのJavascript -->
+    <script>
+        new Splide('.splide', {
+            autoplay: true,
+            inteval: 2000,
+            type: "loop",
+        }).mount();
+    </script>
+</body>
+
+</html>

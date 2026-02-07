@@ -1,0 +1,113 @@
+@charset "utf-8";
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Fugaz One", "BIZ UDMincho", "Kaisei Decol", sans-serif;
+    font-size: 1em;
+    font-weight: 400;
+    font-style: normal;
+    color: #0E0046;
+    background-image: url(../img/bg.png);
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto 64px;
+}
+
+
+/* 副題の装飾 */
+h2.ribbon {
+    font-family: "BIZ UDMincho", sans-serif;
+    font-size: 3em;
+    text-align: center;
+    color: #FEFEFE;
+    margin: 32px auto;
+    display: block;
+    width: fit-content;
+    position: relative;
+    padding: 0.2em 1em;
+    line-height: 1;
+    background: #81c9c9;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+/* 左リボン */
+h2.ribbon::before {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: -32px;
+    z-index: 1;
+    border: 24px solid #81c9c9;
+    border-left-color: transparent;
+}
+
+/* 右リボン */
+h2.ribbon::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    right: -32px;
+    z-index: 1;
+    border: 24px solid #81c9c9;
+    border-right-color: transparent;
+}
+
+/* 折り返し影（左） */
+h2.ribbon span::before {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 2;
+    border-bottom: 12px solid transparent;
+    border-right: 16px solid #1E6F73;
+}
+
+/* 折り返し影（右） */
+h2.ribbon span::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 2;
+    border-bottom: 12px solid transparent;
+    border-left: 16px solid #1E6F73;
+}
+
+
+/* 1/23ｈ２へのCSS追加（ふんわり） ここから＊　ribbon.jsを作成し読み込ませています*/
+.ribbon {
+    opacity: 0;
+    /* 初期状態は透明 */
+    transform: translateY(20px);
+    /* 下から少し浮かせる */
+    transition: opacity 2s ease, transform 2s ease;
+}
+
+.ribbon.show {
+    opacity: 1;
+    /* 表示 */
+    transform: translateY(0);
+    /* 元の位置に戻す */
+}
+
+/* ｈ２へのCSS追加（ふんわり） ここまで*/
+
+p {
+    font-family: "Kaisei Decol", sans-serif;
+}
+
+/* 大文字化 */
+.capitalize {
+    text-transform: capitalize;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
